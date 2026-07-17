@@ -23,7 +23,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="mt-5 text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl"
           >
-            The Science of Learning,
+            Welcome PETTOP SCHOOLS NETWORK
             <span className="block text-gold">The Art of Independence</span>
           </motion.h1>
 
